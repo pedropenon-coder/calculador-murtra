@@ -10,7 +10,7 @@ header{background:linear-gradient(120deg,#142b4b,#2457d6);color:#fff;padding:30p
 .brand{display:flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.95;font-weight:700}.murtra-logo{display:block;width:76px;height:auto;object-fit:contain;background:#fff;padding:5px;border-radius:5px}.brand-mark{display:none}
 h1{font-size:clamp(25px,4vw,36px);margin:8px 0 5px;letter-spacing:-.03em}.sub{opacity:.82;margin:0}
 main{max-width:1200px;margin:26px auto;padding:0 20px}
-.layout{display:grid;grid-template-columns:340px 1fr;gap:20px;align-items:start}
+.layout{display:grid;grid-template-columns:1fr;gap:20px;align-items:start}
 .card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 5px 22px #17243a08}
 .panel{padding:22px}.panel h2,.results-head h2{margin:0 0 5px;font-size:19px}.hint{color:var(--muted);font-size:13px;margin:0 0 20px}
 label{display:block;font-weight:650;font-size:13px;margin:15px 0 7px}
@@ -27,32 +27,31 @@ input:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #2457d61a
 .filters{display:flex;gap:10px;padding:14px 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .filters input{max-width:280px;padding:9px 12px}.filters select{max-width:210px;padding:9px 12px}
 .brand-mark{display:inline-grid;place-items:center;width:27px;height:27px;border:1px solid #ffffff80;border-radius:8px;font-weight:900;margin-right:8px}.brand-sep{opacity:.55;margin:0 6px}.detail-btn{border:1px solid #cbd6e5;background:#f7f9fc;color:#2049a7;border-radius:8px;padding:7px 10px;font-weight:700;cursor:pointer}.detail-row td{background:#dceaff;padding:18px;border-top:3px solid #2457d6;border-bottom:3px solid #2457d6}.tech-sheet{border:1px solid #9dbcf4;border-left:6px solid #2457d6;border-radius:12px;padding:18px;background:#f3f7ff;box-shadow:inset 0 0 0 1px #ffffff; color:#142b4b}.tech-sheet>strong{font-size:15px;color:#163d83}.detail-row .tech-grid span{background:#fff;border:1px solid #d8e5fb;border-radius:9px;padding:10px}.tech-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:12px}.tech-grid span{font-size:12px;color:#778399}.tech-grid strong{display:block;color:#1c2940;font-size:13px;margin-top:4px}.measure-wrap{position:relative}.measure-wrap span{position:absolute;right:14px;top:12px;color:#758197;font-weight:700}.measure-wrap input{padding-right:48px}.order-box{margin-top:14px;padding:14px;border:2px solid #2457d6;border-radius:12px;background:#edf4ff;color:#173b78}.order-box strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em}.order-value{font-size:25px;font-weight:850;margin-top:4px}.order-note{font-size:11px;color:#526987;margin-top:5px}.choice-area{margin-top:12px}.choice-area[hidden]{display:none}.divider{height:1px;background:#e8edf4;margin:22px 0}.choice-area h2{margin-bottom:14px}.choice-area select{margin-bottom:15px}.mode button{font-size:13px}.actions{display:flex;gap:10px;flex-wrap:wrap}
-.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:760px}th{text-align:left;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.07em;background:#fafbfd;padding:12px 16px}
-td{padding:14px 16px;border-top:1px solid var(--line);vertical-align:top;font-size:13px}
-td strong{font-size:13px}.desc{font-weight:650;max-width:360px}.muted{color:var(--muted);font-size:12px;margin-top:4px}
+.table-wrap{width:100%;overflow-x:hidden}.table-wrap table{width:100%;border-collapse:collapse;min-width:0;table-layout:fixed}table{width:100%;border-collapse:collapse}th{text-align:left;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.04em;background:#fafbfd;padding:9px 7px;overflow-wrap:anywhere}
+td{padding:10px 7px;border-top:1px solid var(--line);vertical-align:top;font-size:12px;overflow-wrap:anywhere;word-break:normal}
+td strong{font-size:12px}.desc{font-weight:650;max-width:none;white-space:normal;overflow-wrap:anywhere}.muted{color:var(--muted);font-size:12px;margin-top:4px}
 .badge{display:inline-block;padding:5px 8px;border-radius:99px;font-size:11px;font-weight:800;white-space:nowrap}
 .ok{background:#e8f7ef;color:var(--green)}.adapt{background:#fff3df;color:var(--amber)}
 .empty{text-align:center;padding:50px 20px;color:var(--muted)}
 .admin{margin-top:22px;padding:22px}.admin summary{font-weight:800;font-size:18px;cursor:pointer;color:#183d7a}.admin-grid{display:grid;grid-template-columns:repeat(4,minmax(150px,1fr));gap:10px}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.admin-actions button,.admin-actions label{border:0;border-radius:9px;padding:10px 14px;font-weight:700;cursor:pointer;background:#eaf0fb;color:#183d7a}.admin-actions .primary{background:var(--blue);color:#fff}.admin-list{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:10px;margin-top:12px}.admin-list table{min-width:800px}.admin-list button{border:0;border-radius:7px;padding:6px 9px;margin-right:5px;cursor:pointer;font-weight:700}.edit-btn{background:#e8f0ff;color:#1949a6}.delete-btn{background:#ffeded;color:#a52a2a}.admin-note{font-size:12px;color:var(--muted);margin:8px 0}.admin-status{font-size:13px;font-weight:700;color:var(--green);margin-left:5px}@media(max-width:850px){.admin-grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.admin-grid{grid-template-columns:1fr}}
 footer{max-width:1200px;margin:15px auto 35px;padding:0 20px;color:var(--muted);font-size:12px}
-@media(max-width:850px){.layout{grid-template-columns:1fr}.results-head{padding:18px}.panel{padding:18px}}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.results-head{padding:18px}.panel{padding:18px}.table-wrap th,.table-wrap td{padding:7px 4px;font-size:10px}.table-wrap th{font-size:9px}.table-wrap td strong{font-size:10px}.badge{font-size:9px;padding:3px 4px}.detail-btn{font-size:10px;padding:5px 4px}}
 @media print{body{background:#fff}header{background:#fff;color:#17243a;padding:15px 0}main{margin:0;padding:0}.layout{display:block}.panel,.filters,.actions{display:none}.card{box-shadow:none;border:0}.results-head{padding:10px 0}footer{margin:10px 0}}
 </style></head>
 <body>
 <header><div class="brand"><img class="murtra-logo" src="data:image/webp;base64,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" alt="Murtra 1892"><span class="brand-sep">·</span><span>HERRAMIENTA TÉCNICA</span></div><h1>Calculador de adaptaciones</h1><p class="sub">Introduce la medida y elige únicamente entre las opciones disponibles, igual que en el Excel.</p></header>
 <main><div class="layout">
 <section class="card panel">
-<h2>1. Introduce la medida</h2><p class="hint">Primero indica qué medida tienes. Las opciones de producto aparecerán después de introducirla.</p>
+<h2>1. Selecciona el producto</h2><p class="hint">Selecciona primero el producto, después introduce las medidas y, por último, elige el color.</p>
+<label for="family">Producto / familia</label><select id="family"><option value="">Todos los productos</option></select>
+<div class="divider"></div><h2>2. Introduce las medidas</h2>
 <div class="mode"><button id="modeM" class="active" type="button">Ancho total mecanismo</button><button id="modeT" type="button">Ancho tejido</button></div>
 <label id="widthLabel" for="width">Ancho total del mecanismo (cm)</label><div class="measure-wrap"><input id="width" type="number" min="0" max="1000" step="0.1" placeholder="Introduce la medida en cm"><span>cm</span></div>
-<div class="small">Al introducir una medida se mostrarán las familias y colores que tienen una opción válida.</div>
+<div class="small">Se mostrarán únicamente las referencias del producto seleccionado que admitan esta medida.</div>
+<div class="divider"></div><h2>3. Selecciona el color</h2>
+<label for="color">Color</label><select id="color"><option value="">Todos los colores</option></select>
 <div id="orderBox" class="order-box" hidden><strong>Ancho total que debe indicarse en el pedido</strong><div id="orderValue" class="order-value">—</div><div id="orderNote" class="order-note">Se calcula a partir del ancho de tejido y el descuento correspondiente al artículo.</div></div>
-<div id="choiceArea" class="choice-area" hidden>
-<div class="divider"></div><h2>2. Selecciona la opción</h2>
-<label for="family">Producto / familia disponible</label><select id="family"><option value="">Todos los productos compatibles</option></select>
-<label for="color">Color disponible</label><select id="color"><option value="">Todos los colores</option></select>
 <div class="actions"><button class="secondary" id="reset" type="button">Limpiar cálculo</button><button class="secondary" id="print" type="button">Imprimir / Guardar PDF</button></div>
-</div>
 </section>
 <section class="card results">
 <div class="results-head"><div><h2>Resultado del cálculo</h2><div class="small" id="summary">Introduce una medida para ver las opciones.</div></div><div class="count" id="count">0 resultados</div></div>
@@ -110,7 +109,7 @@ async function fetchSharedCatalog(){
   if(error)throw error;
   if(data&&data.length){catalog=data.map(row=>row.producto).filter(Boolean);localStorage.setItem(STORAGE_KEY,JSON.stringify(catalog));}
   else {catalog=initialCatalog.map(x=>({...x}));}
-  refreshAdmin();run();
+  refreshAdmin();populateProductOptions();run();
  }catch(err){console.error("Supabase: no se pudo leer el catálogo",err);catalog=loadCatalog();refreshAdmin();run();$("ownerStatus").textContent="No se pudo conectar con la base de datos: "+(err.message||err);}
 }
 async function saveCatalog(){
@@ -127,29 +126,25 @@ async function saveCatalog(){
 }
 let mode="mecanismo", results=[];
 const $=id=>document.getElementById(id);
-const families=[...new Set(catalog.map(x=>x.familia))].sort((a,b)=>a.localeCompare(b,"es"));
-function setMode(m){mode=m;$("modeM").classList.toggle("active",m==="mecanismo");$("modeT").classList.toggle("active",m==="tejido");$("widthLabel").textContent=m==="mecanismo"?"Ancho total del mecanismo (cm)":"Ancho del tejido (cm)";$ ("width").placeholder=m==="mecanismo"?"Ej. 58":"Ej. 54,5";run();}
+function setMode(m){mode=m;$("modeM").classList.toggle("active",m==="mecanismo");$("modeT").classList.toggle("active",m==="tejido");$("widthLabel").textContent=m==="mecanismo"?"Ancho total del mecanismo (cm)":"Ancho del tejido (cm)";$("width").placeholder=m==="mecanismo"?"Ej. 58":"Ej. 54,5";run();}
 $("modeM").onclick=()=>setMode("mecanismo");$("modeT").onclick=()=>setMode("tejido");
-function getBaseMatches(w){return catalog.filter(x=>mode==="mecanismo"?(w>=x.minMecanismo&&w<=x.maxMecanismo):(w>=x.minMecanismo-x.cmMenosTejido&&w<=x.maxMecanismo-x.cmMenosTejido));}
-function fillOptions(base){
+function populateProductOptions(){
  const familySelect=$("family"), colorSelect=$("color"), oldFamily=familySelect.value, oldColor=colorSelect.value;
- const fs=[...new Set(base.map(x=>x.familia))].sort((a,b)=>a.localeCompare(b,"es"));
- familySelect.innerHTML='<option value="">Todos los productos compatibles</option>'+fs.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("");
+ const fs=[...new Set(catalog.map(x=>x.familia).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
+ familySelect.innerHTML='<option value="">Todos los productos</option>'+fs.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("");
  familySelect.value=fs.includes(oldFamily)?oldFamily:"";
- const scoped=familySelect.value?base.filter(x=>x.familia===familySelect.value):base;
+ const scoped=familySelect.value?catalog.filter(x=>x.familia===familySelect.value):catalog;
  const cs=[...new Set(scoped.map(x=>x.color).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
  colorSelect.innerHTML='<option value="">Todos los colores</option>'+cs.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("");
  colorSelect.value=cs.includes(oldColor)?oldColor:"";
 }
+function getBaseMatches(w){return catalog.filter(x=>mode==="mecanismo"?(w>=x.minMecanismo&&w<=x.maxMecanismo):(w>=x.minMecanismo-x.cmMenosTejido&&w<=x.maxMecanismo-x.cmMenosTejido));}
 function run(){
  const raw=$("width").value.trim(), w=Number(raw), has=raw!==""&&Number.isFinite(w)&&w>0;
- $("choiceArea").hidden=!has;
- if(!has){results=[];$("orderBox").hidden=true;$("family").innerHTML='<option value="">Todos los productos compatibles</option>';$("color").innerHTML='<option value="">Todos los colores</option>';render("Introduce una medida para ver las opciones.");return;}
- const base=getBaseMatches(w);fillOptions(base);
- const fam=$("family").value, color=$("color").value;
+ if(!has){results=[];$("orderBox").hidden=true;render("Selecciona un producto e introduce una medida para ver las opciones.");return;}
+ const base=getBaseMatches(w), fam=$("family").value, color=$("color").value;
  results=base.filter(x=>(!fam||x.familia===fam)&&(!color||x.color===color));
- updateOrderWidth(w,results);
- render();
+ updateOrderWidth(w,results);render();
 }
 function updateOrderWidth(tejido,items){
  const box=$("orderBox"), head=$("orderHead");
@@ -171,8 +166,8 @@ function render(message){
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function fmt(n){return Number(n).toLocaleString("es-ES",{maximumFractionDigits:1});}
 function fmtC1(n){return Number(n).toLocaleString("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2});}
-$("width").oninput=run;$("family").onchange=()=>{const w=Number($("width").value);fillOptions(getBaseMatches(w));run();};$("color").onchange=run;
-$("reset").onclick=()=>{$("width").value="";$("family").value="";$("color").value="";run();};
+$("width").oninput=run;$("family").onchange=()=>{populateProductOptions();run();};$("color").onchange=run;
+$("reset").onclick=()=>{$("width").value="";$("family").value="";populateProductOptions();run();};
 $("print").onclick=()=>window.print();
 function refreshAdmin(){
  const body=$("adminRows"); if(!body)return; body.innerHTML="";
@@ -214,6 +209,7 @@ $("importCatalog").onchange=async e=>{if(!requireOwner()){e.target.value="";retu
  }catch(err){alert("No se pudo importar el Excel. Descarga primero la plantilla desde este calculador y conserva los encabezados de la primera fila.\n\n"+err.message);}finally{e.target.value="";}};
 $("restoreCatalog").onclick=()=>{if(!requireOwner())return;if(!confirm("Se perderán los cambios guardados y se recuperará el catálogo original del calculador. ¿Continuar?"))return;catalog=initialCatalog.map(x=>({...x}));saveCatalog();refreshAdmin();run();$("adminStatus").textContent="Catálogo original restaurado.";};
 refreshAdmin();
+populateProductOptions();
 render();
 fetchSharedCatalog();
 </script></body></html>
